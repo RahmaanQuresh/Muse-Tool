@@ -10,6 +10,7 @@ install step.
 | --- | --- |
 | [md-link-check](tools/md-link-check/) | Finds broken relative links and missing heading anchors in a tree of Markdown files. Useful for keeping a notes vault or docs folder honest. |
 | [csv-summary](tools/csv-summary/) | Per-column summary of a CSV file: present, missing, and distinct counts, plus min, max, and mean for numeric columns. A fast first look at an unfamiliar export. |
+| [leak-scan](tools/leak-scan/) | Pre-commit secret scanner: flags private key blocks, common token shapes, and hard-coded password or API key assignments. Prints file, line, and rule only, never the matched value. |
 
 ## Layout
 
