@@ -13,6 +13,7 @@ install step.
 | [leak-scan](tools/leak-scan/) | Pre-commit secret scanner: flags private key blocks, common token shapes, and hard-coded password or API key assignments. Prints file, line, and rule only, never the matched value. |
 | [claim-gate](tools/claim-gate/) | Reserves offers across workers before they act. Blocks duplicate claims across URLs and shows changed terms for review. |
 | [proof-ledger](tools/proof-ledger/) | Checks worker status claims against recorded receipts and blocks missing, changed, or insufficient proof. |
+| [drop-gate](tools/drop-gate/) | Blocks outgoing finds with missing names, links, or required facts and flags repeated URLs before sending. |
 
 ## Layout
 
